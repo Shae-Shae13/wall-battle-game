@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wall Clash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <h1>Wall Clash</h1>
+      <div class="scoreboard">
+        <div><span class="blue-dot"></span> Blue base: <b id="blueHealth">1000</b></div>
+        <div><span class="red-dot"></span> Red base: <b id="redHealth">1000</b></div>
+      </div>
+    </header>
+
+    <section id="arena" class="arena" aria-label="Battle arena">
+      <aside class="base blue-base">
+        <span>BLUE</span>
+      </aside>
+
+      <div id="wall" class="wall" aria-label="Center wall">
+        <span>WALL</span>
+      </div>
+
+      <aside class="base red-base">
+        <span>RED</span>
+      </aside>
+
+      <div id="message" class="message"></div>
+    </section>
+
+    <footer class="controls">
+      <section class="team-controls">
+        <h2>Blue Army</h2>
+        <button data-team="blue" data-type="soldier">Spawn Soldier · $50</button>
+        <button data-team="blue" data-type="tank">Spawn Tank · $120</button>
+      </section>
+
+      <section class="team-controls">
+        <h2>Red Army</h2>
+        <button data-team="red" data-type="soldier">Spawn Soldier · $50</button>
+        <button data-team="red" data-type="tank">Spawn Tank · $120</button>
+      </section>
+    </footer>
+
+    <div class="currency">
+      <span>Blue gold: <b id="blueGold">300</b></span>
+      <span>Red gold: <b id="redGold">300</b></span>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
